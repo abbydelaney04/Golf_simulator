@@ -1,0 +1,7 @@
+ipykernel
+numpy
+nbformat
+pytest
+matplotlib
+scipy
+pandas
